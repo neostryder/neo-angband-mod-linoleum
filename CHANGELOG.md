@@ -26,6 +26,10 @@ were not retagged.
 
 ## [Unreleased]
 
+### Changed
+
+- [Visible] [Compatibility] **Linoleum now needs Neo Angband 1.23.0-beta.5 or later.** An older game will not enable the mod, so update the game first. The tile packs are unchanged.
+
 ## 1.6.0-beta.2 - 2026-10-30
 
 ### Changed
