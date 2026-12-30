@@ -24,6 +24,7 @@
  *   4. Deterministic: the same content produces the same colours every launch.
  */
 
+import { ENGINE_VERSION } from "@rpgm-tools/neo-angband-core";
 import { apiRangeVerdict, validateManifest } from "@rpgm-tools/neo-angband-mod-sdk";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
@@ -979,7 +980,7 @@ describe("the mod API 2 entry point", () => {
     const document = JSON.parse(readFileSync(new URL("./manifest.json", import.meta.url), "utf8"));
     const manifest = validateManifest(document, { code: ["plugin.js"] });
     expect(manifest.api).toBe(plugin.api);
-    expect(document.data.engine.range).toBe(">=1.23.0-beta.5");
+    expect(document.data.engine.range).toBe(`>=${ENGINE_VERSION}`);
   });
 
   const engineOf = (over = {}) => ({

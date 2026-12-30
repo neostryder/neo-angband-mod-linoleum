@@ -23,7 +23,7 @@ Kin fill is the default for new mod-added content. When a relative's tile would 
 
 ## What it needs
 
-- **Engine:** `>=1.23.0-beta.5`
+- **Engine:** `>=1.23.0-beta.6`
 - **Shape:** `tiles`
 - **Facets:** `tiles`, `plugin`
 - **Capabilities:** none
